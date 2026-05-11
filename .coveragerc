@@ -1,0 +1,14 @@
+[run]
+source = app
+
+[report]
+omit =
+    app/extensions.py
+    app/exceptions/base.py
+    app/providers/base.py
+    app/repositories/base.py
+    app/schemas/*
+    app/utils/logging.py
+    app/config.py
+    app/*/__init__.py
+    app/__init__.py
